@@ -1,0 +1,34 @@
+{
+  "run_utc": "2026-12-09T11:50:37Z",
+  "input_file": "tests/synthetic_inputs/SYNTHETIC_missing_value_row.csv",
+  "input_sha256": "e258f909de13d6edc2ca582365c88b7a8042f05bf1c9551f347e333c41719c74",
+  "working_copy": "tests/runs/T02d_missing_value_row/work/SYNTHETIC_missing_value_row_working_copy.csv",
+  "working_copy_sha256": "e258f909de13d6edc2ca582365c88b7a8042f05bf1c9551f347e333c41719c74",
+  "original_unchanged": true,
+  "fields": [
+    "document_id",
+    "section",
+    "text",
+    "question",
+    "expected_answer"
+  ],
+  "records_read": 3,
+  "records_valid": 2,
+  "records_rejected": 1,
+  "blank_lines_skipped": 0,
+  "unique_document_texts": 2,
+  "duplicate_text_records": 0,
+  "records_per_section": {
+    "Access": 1,
+    "Privacy": 1
+  },
+  "eval_case_types": {
+    "abstain": 1,
+    "answerable": 1
+  },
+  "json_crosscheck": {
+    "status": "not requested",
+    "mismatches": []
+  },
+  "data_dictionary_check": "not requested"
+}

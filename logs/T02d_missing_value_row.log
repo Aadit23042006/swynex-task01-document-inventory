@@ -1,0 +1,13 @@
+[2026-12-09 11:50:37Z] START document inventory run for SYNTHETIC_missing_value_row.csv
+[2026-12-09 11:50:37Z] original input: tests/synthetic_inputs/SYNTHETIC_missing_value_row.csv  SHA-256=e258f909de13d6edc2ca582365c88b7a8042f05bf1c9551f347e333c41719c74
+[2026-12-09 11:50:37Z] working copy: tests/runs/T02d_missing_value_row/work/SYNTHETIC_missing_value_row_working_copy.csv  SHA-256=e258f909de13d6edc2ca582365c88b7a8042f05bf1c9551f347e333c41719c74
+[2026-12-09 11:50:37Z] fields expected (5): document_id, section, text, question, expected_answer
+[2026-12-09 11:50:37Z] records read=3 valid=2 rejected=1 blank_lines_skipped=0
+[2026-12-09 11:50:37Z] REJECTED line 3 id=DOCUMENT-9002 code=missing_value (empty field(s): question)
+[2026-12-09 11:50:37Z] wrote tests/runs/T02d_missing_value_row/output/document_inventory.csv (2 rows)
+[2026-12-09 11:50:37Z] wrote tests/runs/T02d_missing_value_row/output/evaluation_cases.csv (2 rows)
+[2026-12-09 11:50:37Z] JSON cross-check: not requested (0 mismatches)
+[2026-12-09 11:50:37Z] data dictionary check: not requested
+[2026-12-09 11:50:37Z] original input unchanged after run: True
+[2026-12-09 11:50:37Z] wrote tests/runs/T02d_missing_value_row/output/run_summary.json, tests/runs/T02d_missing_value_row/output/change_log.md, tests/runs/T02d_missing_value_row/output/rejected_records.csv
+[2026-12-09 11:50:37Z] DONE

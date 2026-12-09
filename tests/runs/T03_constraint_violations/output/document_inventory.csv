@@ -1,0 +1,2 @@
+document_id,section,text,char_count,word_count,text_fingerprint,duplicate_group,duplicate_of,eval_case_id,eval_case_type,source_file,source_line,provenance,license_note
+DOCUMENT-9101,Access,Synthetic valid note.,21,3,dfa11f237fb9,G01,,EVAL-0001,answerable,SYNTHETIC_constraint_violations.csv,2,synthetic - fictional practice data supplied by Swynex (Task 01),supplied for training use; synthetic/licensed input only; no real customer or student data

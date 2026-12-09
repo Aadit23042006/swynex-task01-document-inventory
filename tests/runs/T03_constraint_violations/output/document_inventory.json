@@ -1,0 +1,18 @@
+[
+  {
+    "document_id": "DOCUMENT-9101",
+    "section": "Access",
+    "text": "Synthetic valid note.",
+    "char_count": 21,
+    "word_count": 3,
+    "text_fingerprint": "dfa11f237fb9",
+    "duplicate_group": "G01",
+    "duplicate_of": "",
+    "eval_case_id": "EVAL-0001",
+    "eval_case_type": "answerable",
+    "source_file": "SYNTHETIC_constraint_violations.csv",
+    "source_line": 2,
+    "provenance": "synthetic - fictional practice data supplied by Swynex (Task 01)",
+    "license_note": "supplied for training use; synthetic/licensed input only; no real customer or student data"
+  }
+]

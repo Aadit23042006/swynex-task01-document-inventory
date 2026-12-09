@@ -1,0 +1,36 @@
+{
+  "run_utc": "2026-12-09T11:50:37Z",
+  "input_file": "input/practice-data.csv",
+  "input_sha256": "794d90b0c32189207b6171b60d74246d4363f3f30d7ab6b1cc476f6b25d954d3",
+  "working_copy": "tests/runs/T06a_json_match/work/practice-data_working_copy.csv",
+  "working_copy_sha256": "794d90b0c32189207b6171b60d74246d4363f3f30d7ab6b1cc476f6b25d954d3",
+  "original_unchanged": true,
+  "fields": [
+    "document_id",
+    "section",
+    "text",
+    "question",
+    "expected_answer"
+  ],
+  "records_read": 24,
+  "records_valid": 24,
+  "records_rejected": 0,
+  "blank_lines_skipped": 0,
+  "unique_document_texts": 3,
+  "duplicate_text_records": 21,
+  "records_per_section": {
+    "Access": 8,
+    "Billing": 8,
+    "Privacy": 8
+  },
+  "eval_case_types": {
+    "abstain": 8,
+    "answerable": 16
+  },
+  "json_crosscheck": {
+    "status": "match",
+    "json_records": 24,
+    "mismatches": []
+  },
+  "data_dictionary_check": "not requested"
+}

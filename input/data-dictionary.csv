@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+document_id,DOCUMENT-0001,Synthetic identifier; preserve as text
+section,Access,Section; fictional practice value
+text,Account reset requests start in account settings.,Text; fictional practice value
+question,How do I reset access?,Question; fictional practice value
+expected_answer,Use account settings.,Expected answer; fictional practice value

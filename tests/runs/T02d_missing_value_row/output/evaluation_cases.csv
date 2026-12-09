@@ -1,0 +1,3 @@
+case_id,document_id,question,expected_answer,case_type,source_line
+EVAL-0001,DOCUMENT-9001,How do I reset access?,Use account settings.,answerable,2
+EVAL-0002,DOCUMENT-9003,Can you share a record?,Abstain; not available.,abstain,4

@@ -1,0 +1,2 @@
+[2026-12-09 11:50:37Z] START document inventory run for SYNTHETIC_does_not_exist.csv
+[2026-12-09 11:50:37Z] REFUSED: input file not found: SYNTHETIC_does_not_exist.csv

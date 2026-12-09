@@ -1,0 +1,17 @@
+[2026-12-09 11:50:37Z] START document inventory run for SYNTHETIC_constraint_violations.csv
+[2026-12-09 11:50:37Z] original input: tests/synthetic_inputs/SYNTHETIC_constraint_violations.csv  SHA-256=10f72d8a0d46a80cc9f5629274a5fe766147bf15d36dbbd51d31f689c1f75995
+[2026-12-09 11:50:37Z] working copy: tests/runs/T03_constraint_violations/work/SYNTHETIC_constraint_violations_working_copy.csv  SHA-256=10f72d8a0d46a80cc9f5629274a5fe766147bf15d36dbbd51d31f689c1f75995
+[2026-12-09 11:50:37Z] fields expected (5): document_id, section, text, question, expected_answer
+[2026-12-09 11:50:37Z] records read=6 valid=1 rejected=5 blank_lines_skipped=0
+[2026-12-09 11:50:37Z] REJECTED line 3 id=DOC-9102 code=invalid_document_id ('DOC-9102' does not match DOCUMENT-NNNN)
+[2026-12-09 11:50:37Z] REJECTED line 4 id=DOCUMENT-9101 code=duplicate_document_id (already used on line 2)
+[2026-12-09 11:50:37Z] REJECTED line 5 id=DOCUMENT-9104 code=sensitive_content_email (field 'text' looks like it contains a email)
+[2026-12-09 11:50:37Z] REJECTED line 6 id=DOCUMENT-9105 code=text_too_long (text has 1249 chars (max 1000))
+[2026-12-09 11:50:37Z] REJECTED line 7 id=DOCUMENT-9106 code=sensitive_content_password (field 'text' looks like it contains a password)
+[2026-12-09 11:50:37Z] wrote tests/runs/T03_constraint_violations/output/document_inventory.csv (1 rows)
+[2026-12-09 11:50:37Z] wrote tests/runs/T03_constraint_violations/output/evaluation_cases.csv (1 rows)
+[2026-12-09 11:50:37Z] JSON cross-check: not requested (0 mismatches)
+[2026-12-09 11:50:37Z] data dictionary check: not requested
+[2026-12-09 11:50:37Z] original input unchanged after run: True
+[2026-12-09 11:50:37Z] wrote tests/runs/T03_constraint_violations/output/run_summary.json, tests/runs/T03_constraint_violations/output/change_log.md, tests/runs/T03_constraint_violations/output/rejected_records.csv
+[2026-12-09 11:50:37Z] DONE

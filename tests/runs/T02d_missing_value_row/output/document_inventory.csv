@@ -1,0 +1,3 @@
+document_id,section,text,char_count,word_count,text_fingerprint,duplicate_group,duplicate_of,eval_case_id,eval_case_type,source_file,source_line,provenance,license_note
+DOCUMENT-9001,Access,Synthetic reset note.,21,3,f2ee0478ce20,G01,,EVAL-0001,answerable,SYNTHETIC_missing_value_row.csv,2,synthetic - fictional practice data supplied by Swynex (Task 01),supplied for training use; synthetic/licensed input only; no real customer or student data
+DOCUMENT-9003,Privacy,Synthetic privacy note.,23,3,f6d6f583598c,G02,,EVAL-0002,abstain,SYNTHETIC_missing_value_row.csv,4,synthetic - fictional practice data supplied by Swynex (Task 01),supplied for training use; synthetic/licensed input only; no real customer or student data

@@ -1,0 +1,4 @@
+[2026-12-09 11:50:37Z] START document inventory run for SYNTHETIC_header_only.csv
+[2026-12-09 11:50:37Z] original input: tests/synthetic_inputs/SYNTHETIC_header_only.csv  SHA-256=bc8c43f76222658b2568e6f37a7634f12351a1b0bd3671ced703d17d8f5936ee
+[2026-12-09 11:50:37Z] working copy: tests/runs/T02b_header_only_file/work/SYNTHETIC_header_only_working_copy.csv  SHA-256=bc8c43f76222658b2568e6f37a7634f12351a1b0bd3671ced703d17d8f5936ee
+[2026-12-09 11:50:37Z] REFUSED: input file has a header but no data rows: SYNTHETIC_header_only.csv

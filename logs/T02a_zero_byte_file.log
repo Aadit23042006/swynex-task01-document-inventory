@@ -1,0 +1,4 @@
+[2026-12-09 11:50:37Z] START document inventory run for SYNTHETIC_empty_zero_bytes.csv
+[2026-12-09 11:50:37Z] original input: tests/synthetic_inputs/SYNTHETIC_empty_zero_bytes.csv  SHA-256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[2026-12-09 11:50:37Z] working copy: tests/runs/T02a_zero_byte_file/work/SYNTHETIC_empty_zero_bytes_working_copy.csv  SHA-256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[2026-12-09 11:50:37Z] REFUSED: input file is empty (0 bytes): SYNTHETIC_empty_zero_bytes.csv

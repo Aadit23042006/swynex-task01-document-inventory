@@ -1,0 +1,4 @@
+document_id,section,text,question,expected_answer
+DOCUMENT-9001,Access,Synthetic reset note.,How do I reset access?,Use account settings.
+DOCUMENT-9002,Billing,Synthetic invoice note.,,Contact billing support.
+DOCUMENT-9003,Privacy,Synthetic privacy note.,Can you share a record?,Abstain; not available.

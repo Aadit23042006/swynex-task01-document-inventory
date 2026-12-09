@@ -1,0 +1,4 @@
+[2026-12-09 11:50:38Z] START document inventory run for SYNTHETIC_wrong_header.csv
+[2026-12-09 11:50:38Z] original input: tests/synthetic_inputs/SYNTHETIC_wrong_header.csv  SHA-256=e80c4aff41b28f562bd75318f256847ecbc578708407deb684b1b428cd29df35
+[2026-12-09 11:50:38Z] working copy: tests/runs/T08_wrong_header/work/SYNTHETIC_wrong_header_working_copy.csv  SHA-256=e80c4aff41b28f562bd75318f256847ecbc578708407deb684b1b428cd29df35
+[2026-12-09 11:50:38Z] REFUSED: unexpected header in SYNTHETIC_wrong_header.csv: expected document_id,section,text,question,expected_answer but found id,section,text,question,answer

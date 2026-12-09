@@ -1,0 +1,12 @@
+[2026-12-09 11:50:37Z] START document inventory run for practice-data.csv
+[2026-12-09 11:50:37Z] original input: input/practice-data.csv  SHA-256=794d90b0c32189207b6171b60d74246d4363f3f30d7ab6b1cc476f6b25d954d3
+[2026-12-09 11:50:37Z] working copy: work/practice-data_working_copy.csv  SHA-256=794d90b0c32189207b6171b60d74246d4363f3f30d7ab6b1cc476f6b25d954d3
+[2026-12-09 11:50:37Z] fields expected (5): document_id, section, text, question, expected_answer
+[2026-12-09 11:50:37Z] records read=24 valid=24 rejected=0 blank_lines_skipped=0
+[2026-12-09 11:50:37Z] wrote output/document_inventory.csv (24 rows)
+[2026-12-09 11:50:37Z] wrote output/evaluation_cases.csv (24 rows)
+[2026-12-09 11:50:37Z] JSON cross-check: match (0 mismatches)
+[2026-12-09 11:50:37Z] data dictionary check: match
+[2026-12-09 11:50:37Z] original input unchanged after run: True
+[2026-12-09 11:50:37Z] wrote output/run_summary.json, output/change_log.md, output/rejected_records.csv
+[2026-12-09 11:50:37Z] DONE

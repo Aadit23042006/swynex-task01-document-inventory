@@ -1,0 +1,6 @@
+source_line,document_id,issue_code,detail
+3,DOC-9102,invalid_document_id,'DOC-9102' does not match DOCUMENT-NNNN
+4,DOCUMENT-9101,duplicate_document_id,already used on line 2
+5,DOCUMENT-9104,sensitive_content_email,field 'text' looks like it contains a email
+6,DOCUMENT-9105,text_too_long,text has 1249 chars (max 1000)
+7,DOCUMENT-9106,sensitive_content_password,field 'text' looks like it contains a password

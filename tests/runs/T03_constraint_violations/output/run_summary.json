@@ -1,0 +1,32 @@
+{
+  "run_utc": "2026-12-09T11:50:37Z",
+  "input_file": "tests/synthetic_inputs/SYNTHETIC_constraint_violations.csv",
+  "input_sha256": "10f72d8a0d46a80cc9f5629274a5fe766147bf15d36dbbd51d31f689c1f75995",
+  "working_copy": "tests/runs/T03_constraint_violations/work/SYNTHETIC_constraint_violations_working_copy.csv",
+  "working_copy_sha256": "10f72d8a0d46a80cc9f5629274a5fe766147bf15d36dbbd51d31f689c1f75995",
+  "original_unchanged": true,
+  "fields": [
+    "document_id",
+    "section",
+    "text",
+    "question",
+    "expected_answer"
+  ],
+  "records_read": 6,
+  "records_valid": 1,
+  "records_rejected": 5,
+  "blank_lines_skipped": 0,
+  "unique_document_texts": 1,
+  "duplicate_text_records": 0,
+  "records_per_section": {
+    "Access": 1
+  },
+  "eval_case_types": {
+    "answerable": 1
+  },
+  "json_crosscheck": {
+    "status": "not requested",
+    "mismatches": []
+  },
+  "data_dictionary_check": "not requested"
+}
